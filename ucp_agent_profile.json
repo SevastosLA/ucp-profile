@@ -42,6 +42,7 @@
           }
         }
       ]
-    }
+    },
+    "payment_handlers": {}
   }
 }
